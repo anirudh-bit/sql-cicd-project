@@ -1,0 +1,30 @@
+[sqlfluff]
+dialect = snowflake       
+# tell SQLFluff we are writing Snowflake SQL
+
+templater = raw           
+# no templating engine (dbt uses jinja — that is Project 2)
+
+max_line_length = 120     
+# flag lines longer than 120 characters
+ 
+[sqlfluff:rules:capitalisation.keywords]
+capitalisation_policy = lower   
+# select, from, where — all lowercase
+ 
+[sqlfluff:rules:capitalisation.identifiers]
+capitalisation_policy = lower   
+# table and column names — all lowercase
+ 
+[sqlfluff:rules:aliasing.table]
+aliasing = explicit             
+# FROM patients AS p — alias must be explicit
+ 
+[sqlfluff:rules:aliasing.column]
+aliasing = explicit             
+# column aliases must also be explicit
+ 
+[sqlfluff:rules:layout.indent]
+indent_unit = space
+tab_space_size = 4              
+# 4-space indentation
