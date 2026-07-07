@@ -1,5 +1,6 @@
 select
-    p.patient_id,
+    
+    p.patient_id ,
     p.patient_name,
     p.date_of_birth,
     l.test_name,
